@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-primary-green: #00FF94;
+  --color-border-heavy: #1A1A1A;
+}
+
+/* Custom scrollbar and ambient visual enhancements */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 148, 0.1);
+  border: 1px solid rgba(0, 255, 148, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 148, 0.3);
+}
+
+/* Cyber Tech Animation Frames */
+@keyframes cyber-scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes cyber-laser {
+  0% {
+    top: 0%;
+    opacity: 0.2;
+  }
+  50% {
+    top: 100%;
+    opacity: 1;
+  }
+  100% {
+    top: 0%;
+    opacity: 0.2;
+  }
+}
+
+.animate-scanline {
+  animation: cyber-scanline 12s linear infinite;
+}
+
+.animate-laser {
+  animation: cyber-laser 6s ease-in-out infinite;
+}
+
+
